@@ -51,7 +51,7 @@ jobs:
           password: ${{ secrets.QUAY_TOKEN }}
 
       - name: Install Cosign
-        uses: sigstore/cosign-installer@v3.8.1
+        uses: sigstore/cosign-installer@v3.10.1
 
       - name: Login to Quay (Cosign)
         run: echo "${{ secrets.QUAY_TOKEN }}" | cosign login quay.io --username "${{ secrets.QUAY_USERNAME }}" --password-stdin
@@ -131,7 +131,7 @@ jobs:
           password: ${{ secrets.QUAY_TOKEN }}
 
       - name: Install Cosign
-        uses: sigstore/cosign-installer@v3.8.1
+        uses: sigstore/cosign-installer@v3.10.1
 
       - name: Login to Quay (Cosign)
         run: echo "${{ secrets.QUAY_TOKEN }}" | cosign login quay.io --username "${{ secrets.QUAY_USERNAME }}" --password-stdin
@@ -175,7 +175,7 @@ jobs:
           version: 'latest'
 
       - name: Install Cosign
-        uses: sigstore/cosign-installer@v3.8.1
+        uses: sigstore/cosign-installer@v3.10.1
 
       - name: Get short SHA
         id: sha
